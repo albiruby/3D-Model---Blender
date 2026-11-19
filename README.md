@@ -12,13 +12,16 @@ image textures at all.
 
 ## Latest
 
-[![Paradise After Dark](covers/paradise-after-dark.png)](Paradise%20After%20Dark)
+[![Kamar Kerjaku](covers/kamar-kerjaku.png)](Kamar%20Kerjaku)
 
-**Paradise After Dark** is a 15-second tropical futurism festival courtyard: a white
-lotus pavilion with pearl ribs and iridescent glass, a central stage and LED wall, a
-turquoise lagoon with caustics and stepping stones, a rock waterfall, and layered
-palms. One continuous camera orbit from the pool to the stage, 1920 × 1080 at 30 fps.
-[Watch the MP4](Paradise%20After%20Dark/PARADISE_AFTER_DARK_15s.mp4).
+**Kamar Kerjaku** is a bedroom-corner study rebuilt from a single reference photo as
+pure geometry: 546 objects and not one image texture. The twenty blind slats, the 103
+keys on the keyboard, the perforated chair back and the trailing pothos are all
+modelled, and a low sun rakes through the blinds onto the floor and the bed. Eight
+Cycles cameras at 1920 × 1080.
+
+New alongside it is the [Workspace Room](Workspace%20Room) home office, rendered in a
+grey clay pass and a flat-colour pass at 1600 × 1200.
 
 ## Selected captures
 

@@ -1,9 +1,14 @@
 # 3D Model — Blender
 
-Five complete procedural Blender productions, built end-to-end in **Blender 5.2.3 LTS**
+Seven complete procedural Blender productions, built end-to-end in **Blender 5.2.3 LTS**
 with the Blender Python API / Blender MCP bridge. No external asset packs, no image
 planes, no pre-rendered backgrounds — the geometry, materials, lighting, cameras and
 animation are all built in Blender.
+
+The two newest entries are interior studies modelled from photo references: the
+[Kamar Kerjaku](Kamar%20Kerjaku) bedroom-corner office and the
+[Workspace Room](Workspace%20Room) home office, both built as pure geometry with no
+image textures at all.
 
 ## Latest
 
@@ -21,11 +26,34 @@ palms. One continuous camera orbit from the pool to the stage, 1920 × 1080 at 3
 |:--:|:--:|
 | [![Abyssal Living City](covers/abyssal-living-city.png)](Abyssal%20Living%20City) | [![Giant Energy Reactor](covers/giant-energy-reactor.png)](Giant%20Energy%20Reactor) |
 | [![Neon Ritual](covers/neon-ritual.png)](Neon%20Ritual) | [![Tropical Island Civilization](covers/tropical-island-civilization.png)](Tropical%20Island%20Civilization) |
+| [![Workspace Room](covers/workspace-room.png)](Workspace%20Room) | [![Kamar Kerjaku](covers/kamar-kerjaku.png)](Kamar%20Kerjaku) |
 
 The covers are curated 1200 × 800 gallery cards in [`covers/`](covers). Full
 render sets stay inside each project folder.
 
 ## Projects
+
+### [Kamar Kerjaku](Kamar%20Kerjaku)
+
+A bedroom-corner study rebuilt from a single reference photo, in pure geometry. No
+image textures: the 20 tilted blind slats, the 103 keys, the perforated chair back
+and the trailing pothos are all modelled. A low sun rakes through the blinds and
+prints stripes on the floor and the bed. Cycles, AgX, 1920 × 1080.
+
+- 546 objects, 8 cameras, 7 build modules
+- Deliverables: `.blend`, 8 final PNGs, 8 preview PNGs, build scripts
+- Chair back is a real 38 × 46 wire lattice, not an alpha texture
+
+### [Workspace Room](Workspace%20Room)
+
+A home-office corner modelled to a photo reference and rendered in two passes: a grey
+clay pass to judge form, then a flat-colour pass. Window with venetian blinds, a
+floating oak shelf, a black steel desk with drawer pedestal, monitor, task lamp,
+speaker, plants and a waste bin. Cycles, 1600 x 1200.
+
+- 6 cameras × 2 passes: clay and colour
+- Deliverables: two `.blend` files, 12 PNGs, one build script
+- No image textures; all detail is geometry
 
 ### [Abyssal Living City](Abyssal%20Living%20City)
 

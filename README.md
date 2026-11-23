@@ -1,16 +1,27 @@
 # 3D Model — Blender
 
-Seven complete procedural Blender productions, built end-to-end in **Blender 5.2.3 LTS**
+Eight complete procedural Blender productions, built end-to-end in **Blender 5.2.3 LTS**
 with the Blender Python API / Blender MCP bridge. No external asset packs, no image
 planes, no pre-rendered backgrounds — the geometry, materials, lighting, cameras and
 animation are all built in Blender.
 
-The two newest entries are interior studies modelled from photo references: the
+The newest entry is [TROPICO - Mini Tropical Island](Mini%20Tropical%20Island), a
+low-poly tropical diorama rebuilt as a major v3 expansion. Alongside it are two
+interior studies modelled from photo references: the
 [Kamar Kerjaku](Kamar%20Kerjaku) bedroom-corner office and the
 [Workspace Room](Workspace%20Room) home office, both built as pure geometry with no
 image textures at all.
 
 ## Latest
+
+[![TROPICO - Mini Tropical Island](covers/tropico-mini-island.png)](Mini%20Tropical%20Island)
+
+**TROPICO - Mini Tropical Island** is the newest production: a low-poly island
+diorama rebuilt as a major v3 expansion with **193.34 m² of measured land**,
+21.50 x 15.09 m footprint, five environmental zones, four named animals and a
+connected lighthouse headland. EEVEE, 1600 x 1600.
+
+The previous latest entry is the [Kamar Kerjaku](Kamar%20Kerjaku) interior study.
 
 [![Kamar Kerjaku](covers/kamar-kerjaku.png)](Kamar%20Kerjaku)
 
@@ -35,6 +46,20 @@ The covers are curated 1200 × 800 gallery cards in [`covers/`](covers). Full
 render sets stay inside each project folder.
 
 ## Projects
+
+### [TROPICO - Mini Tropical Island](Mini%20Tropical%20Island)
+
+A low-poly tropical island diorama rebuilt as a major v3 expansion. The real
+terrain grows to a **193.34 m²** total landmass (183.47 m² core, exactly 1.50x v1)
+across five zones: Cottage & Garden, Waterfall & Lagoon, Lighthouse & Cliff,
+Large Beach & Recreation, and Pier & Marina. The lighthouse headland is connected
+by a real grass/rock isthmus; four named animals live in a dedicated `ANIMALS`
+collection. EEVEE, 1600 x 1600.
+
+- 242 objects, 237 mesh objects, 33,776 triangles, 59 materials
+- Deliverables: v1/v2/v3 `.blend`, full render set, expansion/refinement/validation
+  scripts, measurement report, scene notes, asset inventory, change log
+- v3 verification: 27/27 checks after reopening the saved project
 
 ### [Kamar Kerjaku](Kamar%20Kerjaku)
 

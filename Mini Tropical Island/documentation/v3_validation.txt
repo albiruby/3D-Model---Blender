@@ -1,0 +1,35 @@
+TROPICO — Mini Tropical Island v3 / saved-file validation
+Blend: D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v3.blend
+Land: 193.34 m2, 21.50 x 15.09 m (v1 122.31 m2, 17.20 x 12.58 m)
+Area vs v1: +58.1% | width ratio 1.25x | depth ratio 1.20x
+Objects: 242 | mesh objects: 237 | triangles: 33776
+
+PASS  v3 blend opens — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v3.blend
+PASS  v1 backup preserved — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v1_backup.blend
+PASS  v2 backup preserved — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v2_backup.blend
+PASS  scene name v3 — TROPICO_Mini_Island_v3
+PASS  EEVEE engine — BLENDER_EEVEE
+PASS  final resolution 1600 — 1600x1600
+PASS  final output path — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\v3_final_render.png
+PASS  orthographic camera — CAM_Diorama
+PASS  island-scale ortho — 24.30
+PASS  16 original collections + ANIMALS — 17/17
+PASS  four named animal assets — Animal_Capybara, Animal_SeaTurtle, Animal_Crab, Animal_Parrot
+PASS  dedicated ANIMALS collection has four — 4
+PASS  ambient seagulls preserved — 3
+PASS  exactly two humans — CHAR_BeachVisitor, CHAR_Fisherman
+PASS  landmarks and expansion meshes present — 12 checked
+PASS  real land expanded — 21.50 x 15.09 m, 193.34 m2
+PASS  land area over v1 target (+40-50%) — +58.1% vs v1 (core scale 1.50x)
+PASS  width target 1.25-1.35x v1 — 1.25x
+PASS  depth target 1.20-1.30x v1 — 1.20x
+PASS  no visible faces on empty material slots — 237 meshes
+PASS  all meshes have a real material — 237 meshes
+PASS  flat shading everywhere — 237 meshes
+PASS  lightweight triangle budget — 33776 triangles
+PASS  blockout delivered
+PASS  terrain preview delivered
+PASS  final render delivered
+PASS  v3 proof render from saved file — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\v3_validation_render.png
+
+RESULT: PASS (27 checks, 0 failed)

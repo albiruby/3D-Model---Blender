@@ -1,0 +1,29 @@
+TROPICO — Mini Tropical Island / saved-file validation
+Blend: D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island.blend
+Rendered from the reopened file (800x800 proof): D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\validation_render.png
+Objects: 221 | Mesh objects: 216 | Triangles: 30082
+
+PASS  blend file opens — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island.blend
+PASS  scene name — TROPICO_Mini_Island
+PASS  render engine is EEVEE — BLENDER_EEVEE
+PASS  render resolution is 1600 square — 1600x1600
+PASS  view transform — Standard
+PASS  camera assigned — CAM_Diorama
+PASS  camera is orthographic — ORTHO
+PASS  camera ortho scale — 19.60
+PASS  camera has target empty
+PASS  world exists — WORLD_TropicalSky
+PASS  sun light exists
+PASS  reference collection plate
+PASS  all 16 collections present — 16/16
+PASS  all required hero objects present — 27 checked
+PASS  exactly two humans — CHAR_BeachVisitor, CHAR_Fisherman (+ fishing-rod child prop)
+PASS  3-4 palms — PALM_Beach_Front, PALM_Hilltop, PALM_Islet, PALM_West_Tall
+PASS  three seagulls — 3
+PASS  every mesh has materials — 216 meshes
+PASS  all faces flat shaded — 216 meshes
+PASS  material library — 58 MAT_ materials
+PASS  low-poly triangle budget — 30082 triangles
+PASS  verification render produced — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\validation_render.png
+
+RESULT: PASS (22 checks, 0 failed)

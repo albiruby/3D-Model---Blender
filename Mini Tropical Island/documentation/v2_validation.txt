@@ -1,0 +1,30 @@
+TROPICO — Mini Tropical Island v2 / saved-file validation
+Blend: D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v2.blend
+Proof render: D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\v2_validation_render.png
+Waterline: 13.66 x 14.40 m (v1 12.29 x 12.71) | +25.9% area
+Terrain + apron extents: 14.22 x 15.04 m
+Objects: 232 | mesh objects: 227 | triangles: 31686
+
+PASS  v2 blend opens — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v2.blend
+PASS  v1 backup preserved — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\project\tropico_mini_island_v1_backup.blend
+PASS  scene name v2 — TROPICO_Mini_Island_v2
+PASS  EEVEE engine — BLENDER_EEVEE
+PASS  final resolution 1600 — 1600x1600
+PASS  final output path — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\v2_final_render.png
+PASS  orthographic camera — CAM_Diorama
+PASS  ortho scale — 21.00
+PASS  16 collections preserved — 16/16
+PASS  v2 expansions and details present — 7 checked
+PASS  four animal characters — ANIMAL_Capybara, ANIMAL_Turtle, ANIMAL_Crab, ANIMAL_Parrot
+PASS  old generic bird removed
+PASS  ambient seagulls preserved — 3
+PASS  exactly two humans — CHAR_BeachVisitor, CHAR_Fisherman
+PASS  island waterline expanded — 13.66 x 14.40 m
+PASS  surface area increase 20-30% — +25.9%
+PASS  flat shading everywhere — 227 meshes
+PASS  all meshes have materials — 227 meshes
+PASS  lightweight triangle budget — 31686 triangles
+PASS  final render exists — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\v2_final_render.png
+PASS  v2 proof render from saved file — D:\Tes Animasi-Motion-Blender\Mini Tropical Island\renders\v2_validation_render.png
+
+RESULT: PASS (21 checks, 0 failed)

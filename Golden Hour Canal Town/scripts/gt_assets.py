@@ -324,12 +324,19 @@ def vehicles():
     mb.grid(out_, 0, False); mb.grid(inn, 1, True, flip=True)
     for s in (0, -1):
         rim = out_[:, s]; mb.tube(rim + [0, 0, .012], .026, 6, 2)
-    mb.box((-L / 2 + .015, 0, .12), (.04, W * .64, .46), 0)
+    for k, m, dx in ((out_, 0, 0.0), (inn, 1, .03)):               # transom closes the stern along the hull profile
+        lo = k[0] + [dx, 0, 0]; hi = lo.copy(); hi[:, 2] = sheer[0]; mb.grid(np.stack([lo, hi]), m, False)
+    mb.rod((L / 2 - .01, 0, keel[-1] - .02), (L / 2 + .02, 0, sheer[-1] + .06), .032, 7, 2)      # stem post
+    # floor boards sit above the waterline, cut to the inner hull at that height
+    zf = .03; q = np.clip((zf - keel - .035) / (sheer - keel - .035), 0, 1) ** (1 / 1.9); hw = beam * W / 2 * .955 * np.sin(q * math.pi / 2) ** .62
+    mb.grid(np.stack([np.stack([xs * L / 2, hw * k, 0 * xs + zf], -1) for k in np.linspace(-1, 1, 5)], 1), 1, False)
+    for y in (-.38, -.23, -.08, .08, .23, .38):
+        w = np.nonzero(hw > abs(y) + .02)[0]
+        if len(w) > 2: mb.rod((xs[w[0]] * L / 2 + .03, y, zf), (xs[w[-1]] * L / 2, y, zf), .005, 4, 3)
     for x, w in ((-1.25, .93), (-.25, .98), (.85, .80)):
         i = int((x / (L / 2) + 1) / 2 * (ns - 1)); mb.box((x, 0, .20), (.26, beam[i] * W * .92, .035), 2)
     for x in np.linspace(-1.6, 1.45, 11):
         i = int(round((x / (L / 2) + 1) / 2 * (ns - 1))); mb.tube(inn[i][1:-1] + [0, 0, .012], .013, 5, 1)
-    mb.box((-.2, 0, -.10), (2.6, .5, .02), 1)
     for s in (-1, 1):
         mb.rod((-1.25, s * .20, .26), (1.10, s * .34, .30), .020, 7, 2); mb.box((1.32, s * .355, .305), (.5, .13, .022), 2, rotz(s * .06)); mb.box((-.62, s * .62, .36), (.05, .03, .09), 3)
     lib('BOAT', mb, ['GT_Boat_Wood', 'GT_Timber', 'GT_Crate', 'GT_Iron'])

@@ -50,7 +50,7 @@ required for a rebuild.
 | Decal projection | Ground stencils projected from empties; faded shop signs, chalk menus and sill grime as fitted decals |
 | Interior mapping | Shop and house windows are single quads that ray-trace a virtual room in the shader |
 | PBR | Principled materials throughout, with metallic, roughness and coat values per surface |
-| Subsurface scattering | Awnings, petals, fruit and skin; leaves use translucency |
+| Subsurface scattering | Awnings, petals, leaves, fruit and skin; thin leaves add translucency |
 | Emissive | Lantern flames, string bulbs, lit rooms, fireflies |
 | Ambient occlusion | AO nodes for grime in stone recesses, plus an AO pass multiplied in the compositor |
 | Planar reflection | Flat canal and fountain surfaces, ray-traced rather than captured by a probe |

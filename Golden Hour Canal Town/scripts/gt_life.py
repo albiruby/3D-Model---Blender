@@ -241,7 +241,7 @@ def build(br):
     b = br[0]
     for lx, ly, sg, k in ((-1.5, -.25, 1, dict(fem=False, top='#d9d4c6', bot='#4a5a6c')), (2.3, .15, -1, dict(fem=False, top='#b9b2a2', bot='#5b5348', style='short'))):
         nn = np.array([-b['dx'][1], b['dx'][0]]); p = b['ctr'] + b['dx'] * lx + nn * ly; dz = float(b['deck'](np.array(lx + .3)) - b['deck'](np.array(lx - .3))) / .6; cyc(p[0], p[1], b['dx'][0] * sg, b['dx'][1] * sg, float(b['deck'](np.array(lx))) + .03, dz * sg, **k)
-    for p, d, k in ((GR.edge_r(-13.4) - GR.SHORE * 1.6, (.5, .87), dict(fem=False, top='#4a6350')), (GR.edge_l(26.5) + GR.SHORE * 2.2, (.5, .87), {}), (GR.edge_l(18.6) + GR.SHORE * 1.9, (-.5, -.87), dict(fem=True, top='#e6dfd0'))): cyc(p[0], p[1], *d, .04, **k)
+    for p, d, k in ((GR.edge_r(-13.4) - GR.SHORE * 1.6, (.5, .87), dict(fem=False, top='#4a6350')), (GR.edge_l(26.5) + GR.SHORE * 2.2, (.5, .87), {}), (GR.edge_l(34.0) + GR.SHORE * 1.4, (-.5, -.87), dict(fem=True, top='#e6dfd0'))): cyc(p[0], p[1], *d, .04, **k)
     # diners, bench sitters
     for i, (x, y, z, th) in enumerate(PR.SEATS):
         n[0] += 1; o = rnd(); person('Diner_%02d' % i, x, y, z - .015, th, 'sit', **o)

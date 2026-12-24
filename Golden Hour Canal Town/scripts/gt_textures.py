@@ -132,14 +132,14 @@ def mids():
     for k in range(4):
         im = Image.new('RGBA', (CW, CH), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         if k == 0:
-            person(d, 560, 470, 1.35, (232, 224, 210))
             d.rectangle([0, 440, CW, CH], fill=(120, 74, 38)); d.rectangle([0, 424, CW, 446], fill=(196, 150, 96))
             for x in range(14, CW, 128):
                 d.rectangle([x, 470, x + 112, CH - 30], fill=(214, 164, 92))
                 for q in range(5):
                     _loaf(d, x + 6 + q * 20, 560, 26, 18); _loaf(d, x + 6 + q * 20, 625, 26, 18, (214, 120, 84))
             for x in (70, 210, 350):
-                d.ellipse([x, 350, x + 104, 440], fill=(240, 206, 180, 255)); d.rectangle([x + 12, 396, x + 92, 426], fill=(168, 74, 60))
+                d.rectangle([x + 44, 396, x + 56, 426], fill=(150, 118, 86)); d.ellipse([x, 384, x + 100, 402], fill=(206, 184, 154))      # cake on a stand
+                d.rounded_rectangle([x + 14, 340, x + 86, 393], 9, fill=(176, 116, 70)); d.rectangle([x + 14, 340, x + 86, 356], fill=(222, 196, 160)); d.rectangle([x + 14, 368, x + 86, 374], fill=(148, 70, 52))
         elif k == 1:
             d.rectangle([90, 500, 670, 526], fill=(136, 86, 46)); d.rectangle([120, 526, 146, CH], fill=(92, 56, 30)); d.rectangle([614, 526, 640, CH], fill=(92, 56, 30))
             for x in (150, 262, 380, 500):

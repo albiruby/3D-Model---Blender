@@ -417,7 +417,7 @@ def interior():
     mx, mz = px + dx * tm, pz + dz * tm
     vm = (mz - zf) / H
     n = g.image(IMG['interior_mid'], g.comb(cu(mx / (rw * 2.0) + .5), vm, 0.0), None, 'EXTEND')
-    ok = S(g, n.outputs['Alpha']) * g.lt(tm, t) * g.gt(vm, 0.0) * g.lt(vm, 1.0)
+    ok = S(g, n.outputs['Alpha']) * g.lt(tm, t) * g.gt(vm, 0.0) * g.lt(vm, 1.0) * g.gt(Hh, .9)      # transoms show only the room behind
     c = g.mix(ok, c, S(g, n.outputs['Color']) * (.85, .8, .74))
     # small pendant glow seen through the glass
     tl = depth * .55 / dy
